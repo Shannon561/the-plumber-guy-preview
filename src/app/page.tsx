@@ -15,7 +15,6 @@ const business = {
   intro:
     "The Plumber Guy Pty Ltd is a family-owned, independent plumbing business based in Underwood and servicing Brisbane and surrounding suburbs. The business works across residential, commercial, and industrial plumbing, with a strong focus on emergency plumbing, hot water systems, and general maintenance.",
   ctaPrimary: "Call Now",
-  ctaSecondary: "Request a Quote",
   areas: [
     "Underwood",
     "Cornubia",
@@ -48,17 +47,17 @@ const business = {
   ],
   reviews: [
     {
-      name: "Local Customer",
+      name: "Google review",
       text: "Quick response and professional service. Reached out fast and handled the job without fuss.",
       rating: 5,
     },
     {
-      name: "Local Customer",
+      name: "Google review",
       text: "Very easy to deal with and communicated clearly throughout the work.",
       rating: 5,
     },
     {
-      name: "Local Customer",
+      name: "Google review",
       text: "Great service for urgent plumbing issues and hot water work.",
       rating: 5,
     },
@@ -153,18 +152,12 @@ export default function Home() {
               {business.tagline}
             </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-8">
               <a
                 href={`tel:${business.phoneHref}`}
                 className="inline-flex items-center justify-center rounded-2xl bg-zinc-900 px-6 py-4 text-base font-semibold text-white shadow-sm transition hover:-translate-y-0.5"
               >
                 {business.ctaPrimary}
-              </a>
-              <a
-                href="#quote"
-                className="inline-flex items-center justify-center rounded-2xl border border-zinc-300 px-6 py-4 text-base font-semibold text-zinc-900 transition hover:bg-zinc-100"
-              >
-                {business.ctaSecondary}
               </a>
             </div>
 
@@ -255,11 +248,6 @@ export default function Home() {
                   Send Enquiry
                 </button>
               </form>
-
-              <p className="mt-4 text-xs leading-5 text-zinc-500">
-                This is currently a visual preview form and can be connected to a live email form
-                endpoint before launch.
-              </p>
             </div>
           </div>
         </div>
@@ -282,8 +270,7 @@ export default function Home() {
               <div key={item} className="rounded-3xl border border-zinc-200 p-6 shadow-sm">
                 <p className="text-lg font-semibold text-zinc-900">{item}</p>
                 <p className="mt-2 text-sm leading-6 text-zinc-600">
-                  Straightforward service, practical advice, and dependable support for urgent and
-                  everyday plumbing needs.
+                  Straightforward service, practical advice, and dependable support for urgent and everyday plumbing needs.
                 </p>
               </div>
             ))}
@@ -388,7 +375,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="quote" className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+      <section className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
         <div className="rounded-[2rem] bg-zinc-900 px-8 py-10 text-white shadow-xl sm:px-10">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
@@ -399,8 +386,7 @@ export default function Home() {
                 Need a reliable {business.trade.toLowerCase()} in {business.region}?
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-300">
-                Make the next step obvious. For this kind of business, the site should point people
-                to the phone number and quote request quickly.
+                Make the next step obvious. For this kind of business, the site should point people to the phone number and quote request quickly.
               </p>
             </div>
 
